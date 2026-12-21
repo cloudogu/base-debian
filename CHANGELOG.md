@@ -7,6 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 ### Changed
 - Update Debian to 13.8
+- Update Makefiles to v11.5.0
 
 ## [13.7-5] - 2026-11-18
 ### Changed
