@@ -1,6 +1,6 @@
 DEBIAN_VERSION=13.8
 DEBIAN_VER_SHA=db311a288aef4e4e0a3c2c1de9a948150774c7a16ac449fc117c899faff8902c
-CHANGE_COUNTER=5
+CHANGE_COUNTER=1
 IMAGE_TAG=$(DEBIAN_VERSION)-$(CHANGE_COUNTER)
 IMAGE_NAME=registry.cloudogu.com/official/base-debian
 IMAGE_NAME_PRERELEASE=registry.cloudogu.com/prerelease_official/base-debian
