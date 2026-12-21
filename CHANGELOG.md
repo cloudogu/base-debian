@@ -8,6 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 - Update Debian 12.15 image digest
 - Update Makefiles to v11.5.0
+- Update ces-build-lib to 6.3.0
 
 ## [12.15-6] - 2026-11-18
 ### Changed
